@@ -1,0 +1,102 @@
+2025-10-24 12:32:44,223 - __main__ - INFO - === Starting Load Test Execution ===
+2025-10-24 12:32:44,225 - __main__ - INFO - Load test configuration: 5 users, 10s ramp-up
+2025-10-24 12:32:44,225 - src.load_testing.load_tester - INFO - Starting load test: LoginLogout with 5 users
+2025-10-24 12:32:44,227 - src.load_testing.load_tester - INFO - Ramping up 5 users over 10 seconds
+2025-10-24 12:33:13,273 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:33:13,481 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:33:17,600 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:33:19,407 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:33:21,455 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:34:00,019 - __main__ - INFO - === Starting Load Test Execution ===
+2025-10-24 12:34:00,023 - __main__ - INFO - Load test configuration: 5 users, 10s ramp-up
+2025-10-24 12:34:00,026 - src.load_testing.load_tester - INFO - Starting load test: LoginLogout with 5 users
+2025-10-24 12:34:00,029 - src.load_testing.load_tester - INFO - Ramping up 5 users over 10 seconds
+2025-10-24 12:34:29,032 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:34:30,210 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:34:32,320 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:34:34,689 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:34:38,725 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:36:03,430 - __main__ - INFO - === Starting Load Test Execution ===
+2025-10-24 12:36:03,431 - __main__ - INFO - Load test configuration: 5 users, 10s ramp-up
+2025-10-24 12:36:03,431 - src.load_testing.load_tester - INFO - Starting load test: LoginLogout with 5 users
+2025-10-24 12:36:03,432 - src.load_testing.load_tester - INFO - Ramping up 5 users over 10 seconds
+2025-10-24 12:36:14,780 - src.load_testing.load_tester - ERROR - Error executing workflow: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-10-24 12:36:19,159 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D3CB90>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e62b0f8c83b7f7c94ecb627d94eba298
+2025-10-24 12:36:19,711 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D74910>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/962ec5893e9c9739b9b645d21fafdae8/element
+2025-10-24 12:36:23,071 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D75A90>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/572727bad159b8aec5ed97c2765e486f/element
+2025-10-24 12:36:23,420 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D90050>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e62b0f8c83b7f7c94ecb627d94eba298
+2025-10-24 12:36:23,889 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D90270>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/962ec5893e9c9739b9b645d21fafdae8/element
+2025-10-24 12:36:27,254 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D90490>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/572727bad159b8aec5ed97c2765e486f/element
+2025-10-24 12:36:27,764 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D906B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e62b0f8c83b7f7c94ecb627d94eba298
+2025-10-24 12:36:28,157 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D908D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/962ec5893e9c9739b9b645d21fafdae8/element
+2025-10-24 12:36:31,332 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D90C00>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/572727bad159b8aec5ed97c2765e486f/element
+2025-10-24 12:36:32,320 - src.load_testing.load_tester - ERROR - Error executing workflow: HTTPConnectionPool(host='localhost', port=61912): Max retries exceeded with url: /session/962ec5893e9c9739b9b645d21fafdae8/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D91150>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-24 12:36:35,423 - src.load_testing.load_tester - ERROR - Error executing workflow: HTTPConnectionPool(host='localhost', port=52571): Max retries exceeded with url: /session/572727bad159b8aec5ed97c2765e486f/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D91370>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-24 12:36:36,398 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D919D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/962ec5893e9c9739b9b645d21fafdae8
+2025-10-24 12:36:39,531 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D91E10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/572727bad159b8aec5ed97c2765e486f
+2025-10-24 12:36:40,470 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D92030>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/962ec5893e9c9739b9b645d21fafdae8
+2025-10-24 12:36:43,596 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D92250>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/572727bad159b8aec5ed97c2765e486f
+2025-10-24 12:36:44,540 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D92470>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/962ec5893e9c9739b9b645d21fafdae8
+2025-10-24 12:36:47,673 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001BF91D92690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/572727bad159b8aec5ed97c2765e486f
+2025-10-24 12:37:08,306 - __main__ - INFO - === Starting Load Test Execution ===
+2025-10-24 12:37:08,307 - __main__ - INFO - Load test configuration: 5 users, 10s ramp-up
+2025-10-24 12:37:08,307 - src.load_testing.load_tester - INFO - Starting load test: LoginLogout with 5 users
+2025-10-24 12:37:08,308 - src.load_testing.load_tester - INFO - Ramping up 5 users over 10 seconds
+2025-10-24 12:37:33,115 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:37:35,486 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:37:37,767 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:37:39,811 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:37:41,610 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:37:44,173 - __main__ - INFO - === Load Test Results ===
+2025-10-24 12:37:44,174 - __main__ - INFO - Total Users: 5
+2025-10-24 12:37:44,174 - __main__ - INFO - Successful Tests: 0
+2025-10-24 12:37:44,174 - __main__ - INFO - Failed Tests: 5
+2025-10-24 12:37:44,174 - __main__ - INFO - Success Rate: 0.00%
+2025-10-24 12:37:44,176 - __main__ - INFO - Total Execution Time: 35.87s
+2025-10-24 12:37:44,177 - __main__ - INFO - Average Response Time: 25.24s
+2025-10-24 12:37:44,177 - __main__ - INFO - Min Response Time: 24.80s
+2025-10-24 12:37:44,178 - __main__ - INFO - Max Response Time: 25.50s
+2025-10-24 12:37:44,178 - __main__ - INFO - Median Response Time: 25.29s
+2025-10-24 12:37:44,178 - __main__ - INFO - Throughput: 0.14 requests/second
+2025-10-24 12:37:44,178 - __main__ - ERROR - Load test execution failed: 'avg_cpu_usage'
+2025-10-24 12:40:22,180 - __main__ - INFO - === Starting Load Test Execution ===
+2025-10-24 12:40:22,181 - __main__ - INFO - Load test configuration: 5 users, 10s ramp-up
+2025-10-24 12:40:22,181 - src.load_testing.load_tester - INFO - Starting load test: LoginLogout with 5 users
+2025-10-24 12:40:22,183 - src.load_testing.load_tester - INFO - Ramping up 5 users over 10 seconds
+2025-10-24 12:40:48,521 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:40:49,675 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:40:51,596 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:40:54,003 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:40:55,224 - src.load_testing.load_tester - ERROR - Error executing workflow: Message: 
+
+2025-10-24 12:40:57,861 - __main__ - INFO - === Load Test Results ===
+2025-10-24 12:40:57,861 - __main__ - INFO - Total Users: 5
+2025-10-24 12:40:57,862 - __main__ - INFO - Successful Tests: 0
+2025-10-24 12:40:57,862 - __main__ - INFO - Failed Tests: 5
+2025-10-24 12:40:57,862 - __main__ - INFO - Success Rate: 0.00%
+2025-10-24 12:40:57,862 - __main__ - INFO - Total Execution Time: 35.68s
+2025-10-24 12:40:57,863 - __main__ - INFO - Average Response Time: 25.62s
+2025-10-24 12:40:57,863 - __main__ - INFO - Min Response Time: 25.03s
+2025-10-24 12:40:57,863 - __main__ - INFO - Max Response Time: 26.34s
+2025-10-24 12:40:57,863 - __main__ - INFO - Median Response Time: 25.49s
+2025-10-24 12:40:57,864 - __main__ - INFO - Throughput: 0.14 requests/second
+2025-10-24 12:40:57,864 - __main__ - ERROR - Load test execution failed: 'avg_cpu_usage'

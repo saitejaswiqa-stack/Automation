@@ -1,0 +1,656 @@
+{
+  "workflow_name": "LoginLogout",
+  "total_users": 100,
+  "successful_tests": 66,
+  "failed_tests": 34,
+  "success_rate": 66.0,
+  "total_execution_time": 640.3088512420654,
+  "avg_response_time": 117.2297754240036,
+  "min_response_time": 40.74338483810425,
+  "max_response_time": 351.7866861820221,
+  "median_response_time": 111.68085956573486,
+  "p95_response_time": 186.72363471984863,
+  "p99_response_time": 351.7866861820221,
+  "throughput": 0.15617463323522843,
+  "avg_cpu_usage": 8.475,
+  "avg_memory_usage": 41.21599786931818,
+  "errors": [
+    "Message: session not created: DevToolsActivePort file doesn't exist; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a0a5b1c\n\t0x7ff74a0a10ea\n\t0x7ff74a09bc03\n\t0x7ff74a0f0bc2\n\t0x7ff74a0f0400\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: session not created: DevToolsActivePort file doesn't exist; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a0a5b1c\n\t0x7ff74a0a10ea\n\t0x7ff74a09bc03\n\t0x7ff74a0f0bc2\n\t0x7ff74a0f0400\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 28.920\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: -0.067\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 2.523\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 0.179\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 2.072\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: -0.027\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 6.841\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: -0.013\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a071c01\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 27.850\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=142.0.7444.61); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a0694c8\n\t0x7ff74a06c8c2\n\t0x7ff74a10ce53\n\t0x7ff74a0e2b0a\n\t0x7ff74a10baba\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=142.0.7444.61); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a0694c8\n\t0x7ff74a06c8c2\n\t0x7ff74a10ce53\n\t0x7ff74a0e2b0a\n\t0x7ff74a10baba\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: -0.486\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 29.574\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 29.873\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 22.771\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: -19.311\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 13.423\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n",
+    "Message: timeout: Timed out receiving message from renderer: 29.515\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+  ],
+  "test_timestamp": "2025-11-18 12:35:12",
+  "detailed_results": [
+    {
+      "user_id": 24,
+      "execution_time": 88.2099256515503,
+      "success": false,
+      "error_message": "Message: session not created: DevToolsActivePort file doesn't exist; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a0a5b1c\n\t0x7ff74a0a10ea\n\t0x7ff74a09bc03\n\t0x7ff74a0f0bc2\n\t0x7ff74a0f0400\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 20,
+      "execution_time": 93.39305877685547,
+      "success": false,
+      "error_message": "Message: session not created: DevToolsActivePort file doesn't exist; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a0a5b1c\n\t0x7ff74a0a10ea\n\t0x7ff74a09bc03\n\t0x7ff74a0f0bc2\n\t0x7ff74a0f0400\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 8,
+      "execution_time": 56.1540105342865,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 28.920\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 0,
+      "execution_time": 79.73098802566528,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 11,
+      "execution_time": 95.38223075866699,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 13,
+      "execution_time": 66.9007785320282,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 40,
+      "execution_time": 60.39807844161987,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: -0.067\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 6,
+      "execution_time": 72.57791304588318,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 2,
+      "execution_time": 94.8240613937378,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 10,
+      "execution_time": 111.12362766265869,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 4,
+      "execution_time": 74.10457038879395,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 7,
+      "execution_time": 67.63082671165466,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 3,
+      "execution_time": 79.71819853782654,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 41,
+      "execution_time": 82.7258939743042,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 2.523\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 15,
+      "execution_time": 115.12507438659668,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 1,
+      "execution_time": 96.73564219474792,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 5,
+      "execution_time": 87.80204463005066,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 28,
+      "execution_time": 81.5802550315857,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 0.179\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 9,
+      "execution_time": 103.0826666355133,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 43,
+      "execution_time": 135.7470576763153,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 23,
+      "execution_time": 94.92434763908386,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 34,
+      "execution_time": 89.50669693946838,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 2.072\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 16,
+      "execution_time": 125.0311644077301,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 17,
+      "execution_time": 120.18193578720093,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 39,
+      "execution_time": 128.3262357711792,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 46,
+      "execution_time": 72.30568647384644,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: -0.027\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 14,
+      "execution_time": 124.53941202163696,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 19,
+      "execution_time": 146.65053129196167,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 45,
+      "execution_time": 137.1280002593994,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 12,
+      "execution_time": 139.8338668346405,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 22,
+      "execution_time": 161.82371997833252,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 42,
+      "execution_time": 136.6798541545868,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 18,
+      "execution_time": 119.7648057937622,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 33,
+      "execution_time": 148.7303650379181,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 29,
+      "execution_time": 151.2878279685974,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 47,
+      "execution_time": 133.5235345363617,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 37,
+      "execution_time": 154.39840507507324,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 32,
+      "execution_time": 162.64022088050842,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 26,
+      "execution_time": 167.5847086906433,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 44,
+      "execution_time": 146.53767251968384,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 36,
+      "execution_time": 156.15773916244507,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 48,
+      "execution_time": 143.16408491134644,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 35,
+      "execution_time": 157.32498359680176,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 25,
+      "execution_time": 168.2857129573822,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 27,
+      "execution_time": 165.22232937812805,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 38,
+      "execution_time": 157.50337934494019,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 49,
+      "execution_time": 143.12895488739014,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 84,
+      "execution_time": 95.45262622833252,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 6.841\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 50,
+      "execution_time": 67.97786283493042,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 56,
+      "execution_time": 65.11566758155823,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 61,
+      "execution_time": 57.570854902267456,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: -0.013\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a071c01\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 53,
+      "execution_time": 75.57303380966187,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 51,
+      "execution_time": 65.85524940490723,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 52,
+      "execution_time": 72.19061875343323,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 62,
+      "execution_time": 95.38001418113708,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 30.000\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 74,
+      "execution_time": 118.80310106277466,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 27.850\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 58,
+      "execution_time": 73.51888155937195,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 55,
+      "execution_time": 82.59808039665222,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 31,
+      "execution_time": 252.02937626838684,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 63,
+      "execution_time": 75.10894823074341,
+      "success": false,
+      "error_message": "Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=142.0.7444.61); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a0694c8\n\t0x7ff74a06c8c2\n\t0x7ff74a10ce53\n\t0x7ff74a0e2b0a\n\t0x7ff74a10baba\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 57,
+      "execution_time": 79.50265455245972,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 71,
+      "execution_time": 40.74338483810425,
+      "success": false,
+      "error_message": "Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=142.0.7444.61); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a0694c8\n\t0x7ff74a06c8c2\n\t0x7ff74a10ce53\n\t0x7ff74a0e2b0a\n\t0x7ff74a10baba\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 82,
+      "execution_time": 86.18454694747925,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: -0.486\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10b996\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 87,
+      "execution_time": 108.69659280776978,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 29.574\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 70,
+      "execution_time": 109.79339265823364,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 68,
+      "execution_time": 115.93690967559814,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 88,
+      "execution_time": 74.8184859752655,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 29.873\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 64,
+      "execution_time": 95.26951026916504,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 30,
+      "execution_time": 351.7866861820221,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 66,
+      "execution_time": 79.03851342201233,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 54,
+      "execution_time": 70.91178297996521,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 90,
+      "execution_time": 99.16199088096619,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 22.771\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 65,
+      "execution_time": 95.07676911354065,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 69,
+      "execution_time": 124.35583662986755,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 21,
+      "execution_time": 241.3380217552185,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 59,
+      "execution_time": 73.989821434021,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 60,
+      "execution_time": 112.94805598258972,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 78,
+      "execution_time": 114.60118675231934,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: -19.311\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 72,
+      "execution_time": 96.85858225822449,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 77,
+      "execution_time": 106.27539944648743,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 67,
+      "execution_time": 138.27104091644287,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 86,
+      "execution_time": 104.14592480659485,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 13.423\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 85,
+      "execution_time": 112.23809146881104,
+      "success": false,
+      "error_message": "Message: timeout: Timed out receiving message from renderer: 29.515\n  (Session info: chrome=142.0.7444.61)\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x7ff74a57a235\n\t0x7ff74a2d2630\n\t0x7ff74a0616dd\n\t0x7ff74a04e8ed\n\t0x7ff74a04e5db\n\t0x7ff74a04c145\n\t0x7ff74a04cbcb\n\t0x7ff74a05bc2e\n\t0x7ff74a07245a\n\t0x7ff74a0796ba\n\t0x7ff74a04d37e\n\t0x7ff74a072184\n\t0x7ff74a10be26\n\t0x7ff74a0ab0ed\n\t0x7ff74a0abf63\n\t0x7ff74a5a5d60\n\t0x7ff74a59fe8a\n\t0x7ff74a5c1005\n\t0x7ff74a2ed71e\n\t0x7ff74a2f4e1f\n\t0x7ff74a2db7c4\n\t0x7ff74a2db97f\n\t0x7ff74a2c18e8\n\t0x7fff9f4e257d\n\t0x7fffa13eaf08\n"
+    },
+    {
+      "user_id": 73,
+      "execution_time": 142.9818844795227,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 76,
+      "execution_time": 137.89390540122986,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 80,
+      "execution_time": 131.64564871788025,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 75,
+      "execution_time": 141.20274758338928,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 81,
+      "execution_time": 159.20020270347595,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 83,
+      "execution_time": 160.63163089752197,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 93,
+      "execution_time": 152.51394367218018,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 96,
+      "execution_time": 126.99608993530273,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 95,
+      "execution_time": 151.40753889083862,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 91,
+      "execution_time": 160.34915447235107,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 79,
+      "execution_time": 186.72363471984863,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 89,
+      "execution_time": 164.45778226852417,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 94,
+      "execution_time": 157.23692679405212,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 92,
+      "execution_time": 216.71893882751465,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 97,
+      "execution_time": 56.89037489891052,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 98,
+      "execution_time": 60.36359429359436,
+      "success": true,
+      "error_message": ""
+    },
+    {
+      "user_id": 99,
+      "execution_time": 91.51296758651733,
+      "success": true,
+      "error_message": ""
+    }
+  ]
+}

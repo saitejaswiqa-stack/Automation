@@ -1,0 +1,2583 @@
+{
+    "title": "Recording 11/12/2025 at 6:25:41 pm",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 1512,
+            "height": 286,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "https://ntp.msn.com/edge/ntp?locale=en-US&title=New%20tab&dsp=1&sp=Bing&query=enterprise&feed_dis=always&en_widget_reg=false&prerender=1&PC=U531",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://ntp.msn.com/edge/ntp?locale=en-US&title=New%20tab&dsp=1&sp=Bing&query=enterprise&feed_dis=always&en_widget_reg=false&prerender=1&PC=U531",
+                    "title": "New tab"
+                }
+            ]
+        },
+        {
+            "type": "navigate",
+            "url": "http://ec2-3-108-225-62.ap-south-1.compute.amazonaws.com:8080/",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://ec2-3-108-225-62.ap-south-1.compute.amazonaws.com:8080/",
+                    "title": ""
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Username"
+                ],
+                [
+                    "#\\:r2\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r2:\"]"
+                ],
+                [
+                    "pierce/#\\:r2\\:"
+                ]
+            ],
+            "offsetY": 23.287498474121094,
+            "offsetX": 61.39996337890625
+        },
+        {
+            "type": "change",
+            "value": "HDFC3552BC",
+            "selectors": [
+                [
+                    "aria/Username"
+                ],
+                [
+                    "#\\:r2\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r2:\"]"
+                ],
+                [
+                    "pierce/#\\:r2\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI&co=aHR0cDovL2VjMi0zLTEwOC0yMjUtNjIuYXAtc291dGgtMS5jb21wdXRlLmFtYXpvbmF3cy5jb206ODA4MA..&hl=en&type=image&v=jdMmXeCQEkPbnFDy9T04NbgJ&theme=light&size=normal&badge=bottomright&anchor-ms=20000&execute-ms=15000&cb=bt57052y5fu2",
+            "selectors": [
+                [
+                    "div:nth-of-type(1) > div > div"
+                ],
+                [
+                    "xpath///*[@id=\"rc-anchor-container\"]/div[3]/div[1]/div/div"
+                ],
+                [
+                    "pierce/div:nth-of-type(1) > div > div"
+                ]
+            ],
+            "offsetY": 52.19999998807907,
+            "offsetX": 51.19999998807907
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/PROCEED →"
+                ],
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div/form/div[3]/button"
+                ],
+                [
+                    "pierce/button"
+                ],
+                [
+                    "text/Proceed →"
+                ]
+            ],
+            "offsetY": 14.6875,
+            "offsetX": 85.39996337890625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "#\\:r6\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r6:\"]"
+                ],
+                [
+                    "pierce/#\\:r6\\:"
+                ]
+            ],
+            "offsetY": 30.9375,
+            "offsetX": 23.39996337890625
+        },
+        {
+            "type": "change",
+            "value": "S",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "#\\:r6\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r6:\"]"
+                ],
+                [
+                    "pierce/#\\:r6\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "s",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Siri@",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "#\\:r6\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r6:\"]"
+                ],
+                [
+                    "pierce/#\\:r6\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "2",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Siri@3103",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "#\\:r6\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r6:\"]"
+                ],
+                [
+                    "pierce/#\\:r6\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/LOGIN →"
+                ],
+                [
+                    "form > button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div/form/button"
+                ],
+                [
+                    "pierce/form > button"
+                ],
+                [
+                    "text/Login →"
+                ]
+            ],
+            "offsetY": 28.046096801757812,
+            "offsetX": 83.39996337890625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "p.MuiTypography-body2"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[1]/div/div[2]/div/div/div/p[2]"
+                ],
+                [
+                    "pierce/p.MuiTypography-body2"
+                ],
+                [
+                    "text/Lead Generation"
+                ]
+            ],
+            "offsetY": 10.024999618530273,
+            "offsetX": 103.2125244140625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/SWITCH ROLE"
+                ],
+                [
+                    "button.MuiButton-outlined"
+                ],
+                [
+                    "xpath//html/body/div[3]/div[3]/ul/div[3]/button[1]"
+                ],
+                [
+                    "pierce/button.MuiButton-outlined"
+                ],
+                [
+                    "text/Switch Role"
+                ]
+            ],
+            "offsetY": 25.587493896484375,
+            "offsetX": 66.637451171875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 182,
+            "offsetX": 828
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Screen Configuration Role"
+                ],
+                [
+                    "li:nth-of-type(5)"
+                ],
+                [
+                    "xpath///*[@id=\":r23:\"]/li[5]"
+                ],
+                [
+                    "pierce/li:nth-of-type(5)"
+                ],
+                [
+                    "text/Screen Configuration"
+                ]
+            ],
+            "offsetY": 14,
+            "offsetX": 106
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/[role=\"dialog\"]",
+                    "aria/SWITCH ROLE"
+                ],
+                [
+                    "div.MuiDialog-root button.MuiButton-contained"
+                ],
+                [
+                    "xpath//html/body/div[4]/div[3]/div/div/div[2]/button[2]"
+                ],
+                [
+                    "pierce/div.MuiDialog-root button.MuiButton-contained"
+                ]
+            ],
+            "offsetY": 24.362503051757812,
+            "offsetX": 64.89996337890625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.css-79elbk div:nth-of-type(3) span"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[1]/div/div/div/div/div[3]/div/div[2]/span"
+                ],
+                [
+                    "pierce/div.css-79elbk div:nth-of-type(3) span"
+                ]
+            ],
+            "offsetY": 8.800003051757812,
+            "offsetX": 81
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Lead Management[role=\"button\"]"
+                ],
+                [
+                    "div.MuiDrawer-root div:nth-of-type(4) > div"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[1]/div[1]/div/div/div/div[4]/div"
+                ],
+                [
+                    "pierce/div.MuiDrawer-root div:nth-of-type(4) > div"
+                ]
+            ],
+            "offsetY": 13,
+            "offsetX": 131
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.css-a1lucd > div"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[1]/div[2]/div[1]/div"
+                ],
+                [
+                    "pierce/div.css-a1lucd > div"
+                ],
+                [
+                    "text/Lead Generation(Individual)"
+                ]
+            ],
+            "offsetY": 16,
+            "offsetX": 70
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/SELECT PRODUCT"
+                ],
+                [
+                    "div.main-content button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[2]/div/div[3]/div/button"
+                ],
+                [
+                    "pierce/div.main-content button"
+                ],
+                [
+                    "text/Select Product"
+                ]
+            ],
+            "offsetY": 15.974990844726562,
+            "offsetX": 104.29998779296875
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Control"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Control"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Control"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Control"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Control"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Control"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Shift"
+        },
+        {
+            "type": "keyUp",
+            "key": "Shift",
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Shift"
+        },
+        {
+            "type": "keyUp",
+            "key": "Shift",
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Shift"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Shift"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Shift"
+        },
+        {
+            "type": "keyUp",
+            "key": "Shift",
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "Control",
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 172,
+            "offsetX": 623
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Health"
+                ],
+                [
+                    "#menu- li:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\":r2f:\"]/li[2]"
+                ],
+                [
+                    "pierce/#menu- li:nth-of-type(2)"
+                ],
+                [
+                    "text/Health"
+                ]
+            ],
+            "offsetY": 22,
+            "offsetX": 77
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 173,
+            "offsetX": 712
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/OPTIMA_SECURE"
+                ],
+                [
+                    "#menu- li:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\":r2g:\"]/li[2]"
+                ],
+                [
+                    "pierce/#menu- li:nth-of-type(2)"
+                ],
+                [
+                    "text/OPTIMA_SECURE"
+                ]
+            ],
+            "offsetY": 22,
+            "offsetX": 106
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/PROCEED"
+                ],
+                [
+                    "div.MuiDialog-root button.MuiButton-contained"
+                ],
+                [
+                    "xpath//html/body/div[3]/div[3]/div/div[2]/button[2]"
+                ],
+                [
+                    "pierce/div.MuiDialog-root button.MuiButton-contained"
+                ],
+                [
+                    "text/Proceed"
+                ]
+            ],
+            "offsetY": 7.5500030517578125,
+            "offsetX": 15.3125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r2j\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r2j:\"]"
+                ],
+                [
+                    "pierce/#\\:r2j\\:"
+                ]
+            ],
+            "offsetY": 27.149993896484375,
+            "offsetX": 206.19998168945312
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 183,
+            "offsetX": 486
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Ahmedabad"
+                ],
+                [
+                    "#menu-95051ce1-dbe0-4ff8-b1cb-c4517176f7c2 li:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\":r2k:\"]/li[1]"
+                ],
+                [
+                    "pierce/#menu-95051ce1-dbe0-4ff8-b1cb-c4517176f7c2 li:nth-of-type(1)"
+                ],
+                [
+                    "text/Ahmedabad"
+                ]
+            ],
+            "offsetY": 20,
+            "offsetX": 96
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 181,
+            "offsetX": 631
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Ghaziabad"
+                ],
+                [
+                    "#menu-1d172465-59b5-407b-9bac-0ada582ed8bf li"
+                ],
+                [
+                    "xpath///*[@id=\":r2m:\"]/li"
+                ],
+                [
+                    "pierce/#menu-1d172465-59b5-407b-9bac-0ada582ed8bf li"
+                ],
+                [
+                    "text/Ghaziabad"
+                ]
+            ],
+            "offsetY": 15,
+            "offsetX": 56
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 184,
+            "offsetX": 909
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#menu-078b31d1-66d3-45cc-a086-74fb424615cf li:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\":r2o:\"]/li[1]"
+                ],
+                [
+                    "pierce/#menu-078b31d1-66d3-45cc-a086-74fb424615cf li:nth-of-type(1)"
+                ]
+            ],
+            "offsetY": 18,
+            "offsetX": 46
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 176,
+            "offsetX": 1223
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/S50889"
+                ],
+                [
+                    "#menu-4a5be9d2-3bef-4a87-b66f-37bb92c68534 li:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\":r2q:\"]/li[1]"
+                ],
+                [
+                    "pierce/#menu-4a5be9d2-3bef-4a87-b66f-37bb92c68534 li:nth-of-type(1)"
+                ],
+                [
+                    "text/S50889"
+                ]
+            ],
+            "offsetY": 17,
+            "offsetX": 52
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 286,
+            "offsetX": 495
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/D6402"
+                ],
+                [
+                    "#menu-0d8a8002-dae2-44dc-9b63-e0951c01dd74 li:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\":r2s:\"]/li[1]"
+                ],
+                [
+                    "pierce/#menu-0d8a8002-dae2-44dc-9b63-e0951c01dd74 li:nth-of-type(1)"
+                ],
+                [
+                    "text/D6402"
+                ]
+            ],
+            "offsetY": 23,
+            "offsetX": 47
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 268,
+            "offsetX": 647
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.MuiBackdrop-root"
+                ],
+                [
+                    "xpath///*[@id=\"menu-fe571179-2611-4636-8996-28a04e71338b\"]/div[1]"
+                ],
+                [
+                    "pierce/div.MuiBackdrop-root"
+                ]
+            ],
+            "offsetY": 210,
+            "offsetX": 560
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 172,
+            "offsetX": 962
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/46178"
+                ],
+                [
+                    "#menu-12d9cb8d-dc7b-4642-a188-c1a43b4a4e59 li:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\":r30:\"]/li[1]"
+                ],
+                [
+                    "pierce/#menu-12d9cb8d-dc7b-4642-a188-c1a43b4a4e59 li:nth-of-type(1)"
+                ],
+                [
+                    "text/46178"
+                ]
+            ],
+            "offsetY": 21,
+            "offsetX": 73
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 173,
+            "offsetX": 1245
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/ATM Leads"
+                ],
+                [
+                    "#menu-f8c91331-fe14-4734-abb5-0eb802b8240e li"
+                ],
+                [
+                    "xpath///*[@id=\":r32:\"]/li"
+                ],
+                [
+                    "pierce/#menu-f8c91331-fe14-4734-abb5-0eb802b8240e li"
+                ],
+                [
+                    "text/ATM Leads"
+                ]
+            ],
+            "offsetY": 21,
+            "offsetX": 62
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 327,
+            "offsetX": 558
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/OptimaSecure"
+                ],
+                [
+                    "#menu-15f00daa-fe9e-4d53-a7af-238e7c46add4 li"
+                ],
+                [
+                    "xpath///*[@id=\":r34:\"]/li"
+                ],
+                [
+                    "pierce/#menu-15f00daa-fe9e-4d53-a7af-238e7c46add4 li"
+                ],
+                [
+                    "text/OptimaSecure"
+                ]
+            ],
+            "offsetY": 12,
+            "offsetX": 184
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 325,
+            "offsetX": 709
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/New"
+                ],
+                [
+                    "#menu-c652f84c-5e65-44fe-955a-144d3fe4c42d li:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\":r36:\"]/li[2]"
+                ],
+                [
+                    "pierce/#menu-c652f84c-5e65-44fe-955a-144d3fe4c42d li:nth-of-type(2)"
+                ],
+                [
+                    "text/New"
+                ]
+            ],
+            "offsetY": 16,
+            "offsetX": 40
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 318,
+            "offsetX": 603
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Salaried"
+                ],
+                [
+                    "#menu-90c88138-b34b-4635-a611-172e592a30e0 li:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\":r3j:\"]/li[1]"
+                ],
+                [
+                    "pierce/#menu-90c88138-b34b-4635-a611-172e592a30e0 li:nth-of-type(1)"
+                ],
+                [
+                    "text/Salaried"
+                ]
+            ],
+            "offsetY": 18,
+            "offsetX": 111
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r3m\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r3m:\"]"
+                ],
+                [
+                    "pierce/#\\:r3m\\:"
+                ]
+            ],
+            "offsetY": 19.04998779296875,
+            "offsetX": 166.19998168945312
+        },
+        {
+            "type": "change",
+            "value": "sai.tejaswi@",
+            "selectors": [
+                [
+                    "#\\:r3m\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r3m:\"]"
+                ],
+                [
+                    "pierce/#\\:r3m\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "2",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "sai.tejaswi@inubesolutions.com",
+            "selectors": [
+                [
+                    "#\\:r3m\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r3m:\"]"
+                ],
+                [
+                    "pierce/#\\:r3m\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r3n\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r3n:\"]"
+                ],
+                [
+                    "pierce/#\\:r3n\\:"
+                ]
+            ],
+            "offsetY": 27.04998779296875,
+            "offsetX": 44.75
+        },
+        {
+            "type": "change",
+            "value": "8105342073",
+            "selectors": [
+                [
+                    "#\\:r3n\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r3n:\"]"
+                ],
+                [
+                    "pierce/#\\:r3n\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 282,
+            "offsetX": 919
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Malayalam"
+                ],
+                [
+                    "li.Mui-focusVisible"
+                ],
+                [
+                    "xpath///*[@id=\":r3p:\"]/li[1]"
+                ],
+                [
+                    "pierce/li.Mui-focusVisible"
+                ],
+                [
+                    "text/Malayalam"
+                ]
+            ],
+            "offsetY": 34,
+            "offsetX": 46
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 303,
+            "offsetX": 1200
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/1:00",
+                    "aria/[role=\"checkbox\"]"
+                ],
+                [
+                    "li:nth-of-type(3) input"
+                ],
+                [
+                    "xpath///*[@id=\":r3r:\"]/li[3]/span[1]/input"
+                ],
+                [
+                    "pierce/li:nth-of-type(3) input"
+                ]
+            ],
+            "offsetY": 22,
+            "offsetX": 13
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.MuiBackdrop-root"
+                ],
+                [
+                    "xpath///*[@id=\"menu-e4b6366f-c85b-4a45-87e1-d155148059c4\"]/div[1]"
+                ],
+                [
+                    "pierce/div.MuiBackdrop-root"
+                ]
+            ],
+            "offsetY": 343,
+            "offsetX": 687
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r3u\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r3u:\"]"
+                ],
+                [
+                    "pierce/#\\:r3u\\:"
+                ]
+            ],
+            "offsetY": 17.449996948242188,
+            "offsetX": 37.29998779296875
+        },
+        {
+            "type": "change",
+            "value": "6",
+            "selectors": [
+                [
+                    "#\\:r3u\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r3u:\"]"
+                ],
+                [
+                    "pierce/#\\:r3u\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r3u\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r3u:\"]"
+                ],
+                [
+                    "pierce/#\\:r3u\\:"
+                ]
+            ],
+            "offsetY": 20.449996948242188,
+            "offsetX": 45.29998779296875
+        },
+        {
+            "type": "change",
+            "value": "682555",
+            "selectors": [
+                [
+                    "#\\:r3u\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r3u:\"]"
+                ],
+                [
+                    "pierce/#\\:r3u\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r3u\\:-helper-text"
+                ],
+                [
+                    "xpath///*[@id=\":r3u:-helper-text\"]"
+                ],
+                [
+                    "pierce/#\\:r3u\\:-helper-text"
+                ]
+            ],
+            "offsetY": 10.387496948242188,
+            "offsetX": 112.29998779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "form > div:nth-of-type(3) label:nth-of-type(2) input"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[2]/div/div[3]/div/form/div[3]/div[2]/div/div[10]/div/div/div/div/div[2]/label[2]/span[1]/input"
+                ],
+                [
+                    "pierce/form > div:nth-of-type(3) label:nth-of-type(2) input"
+                ]
+            ],
+            "offsetY": 6.587493896484375,
+            "offsetX": 18.9124755859375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r43\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r43:\"]"
+                ],
+                [
+                    "pierce/#\\:r43\\:"
+                ]
+            ],
+            "offsetY": 8.04998779296875,
+            "offsetX": 194.19998168945312
+        },
+        {
+            "type": "change",
+            "value": "25323723263",
+            "selectors": [
+                [
+                    "#\\:r43\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r43:\"]"
+                ],
+                [
+                    "pierce/#\\:r43\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 306,
+            "offsetX": 660
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/UTIB0000363"
+                ],
+                [
+                    "#menu-e55e12fa-e636-47dd-a64d-895330def5ba li"
+                ],
+                [
+                    "xpath///*[@id=\":r45:\"]/li"
+                ],
+                [
+                    "pierce/#menu-e55e12fa-e636-47dd-a64d-895330def5ba li"
+                ],
+                [
+                    "text/UTIB0000363"
+                ]
+            ],
+            "offsetY": 14,
+            "offsetX": 77
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r46\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r46:\"]"
+                ],
+                [
+                    "pierce/#\\:r46\\:"
+                ]
+            ],
+            "offsetY": 23.04998779296875,
+            "offsetX": 58.29998779296875
+        },
+        {
+            "type": "change",
+            "value": "HDFC",
+            "selectors": [
+                [
+                    "#\\:r46\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r46:\"]"
+                ],
+                [
+                    "pierce/#\\:r46\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r48\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r48:\"]"
+                ],
+                [
+                    "pierce/#\\:r48\\:"
+                ]
+            ],
+            "offsetY": 26.449996948242188,
+            "offsetX": 203.19998168945312
+        },
+        {
+            "type": "change",
+            "value": "7242746246284",
+            "selectors": [
+                [
+                    "#\\:r48\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r48:\"]"
+                ],
+                [
+                    "pierce/#\\:r48\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r49\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r49:\"]"
+                ],
+                [
+                    "pierce/#\\:r49\\:"
+                ]
+            ],
+            "offsetY": 30.387496948242188,
+            "offsetX": 253.75
+        },
+        {
+            "type": "change",
+            "value": "2025-12-04",
+            "selectors": [
+                [
+                    "#\\:r49\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r49:\"]"
+                ],
+                [
+                    "pierce/#\\:r49\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r4c\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r4c:\"]"
+                ],
+                [
+                    "pierce/#\\:r4c\\:"
+                ]
+            ],
+            "offsetY": 19.050003051757812,
+            "offsetX": 176.19998168945312
+        },
+        {
+            "type": "change",
+            "value": "Floater",
+            "selectors": [
+                [
+                    "#\\:r4c\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r4c:\"]"
+                ],
+                [
+                    "pierce/#\\:r4c\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 242,
+            "offsetX": 720
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/1 Adult"
+                ],
+                [
+                    "li.Mui-focusVisible"
+                ],
+                [
+                    "xpath///*[@id=\":r4e:\"]/li[1]"
+                ],
+                [
+                    "pierce/li.Mui-focusVisible"
+                ],
+                [
+                    "text/1 Adult"
+                ]
+            ],
+            "offsetY": 17,
+            "offsetX": 86
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 252,
+            "offsetX": 922
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/2000000"
+                ],
+                [
+                    "li:nth-of-type(4)"
+                ],
+                [
+                    "xpath///*[@id=\":r4g:\"]/li[4]"
+                ],
+                [
+                    "pierce/li:nth-of-type(4)"
+                ],
+                [
+                    "text/2000000"
+                ]
+            ],
+            "offsetY": 20,
+            "offsetX": 42
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 193,
+            "offsetX": 1220
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/1 Year"
+                ],
+                [
+                    "#menu-94781358-6d38-4cd3-88af-b55726416de9 li:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\":r4i:\"]/li[1]"
+                ],
+                [
+                    "pierce/#menu-94781358-6d38-4cd3-88af-b55726416de9 li:nth-of-type(1)"
+                ],
+                [
+                    "text/1 Year"
+                ]
+            ],
+            "offsetY": 19,
+            "offsetX": 44
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 290,
+            "offsetX": 460
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Self"
+                ],
+                [
+                    "#menu-8092b4a6-eb1f-4a10-86fb-af362cc40f24__3fdaa8aa-fdab-4d51-a2dc-7401d505694b\\:1A__tab1 li:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\":r5b:\"]/li[2]"
+                ],
+                [
+                    "pierce/#menu-8092b4a6-eb1f-4a10-86fb-af362cc40f24__3fdaa8aa-fdab-4d51-a2dc-7401d505694b\\:1A__tab1 li:nth-of-type(2)"
+                ],
+                [
+                    "text/Self"
+                ]
+            ],
+            "offsetY": 11,
+            "offsetX": 55
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 268,
+            "offsetX": 649
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Miss"
+                ],
+                [
+                    "li:nth-of-type(4)"
+                ],
+                [
+                    "xpath///*[@id=\":r5d:\"]/li[4]"
+                ],
+                [
+                    "pierce/li:nth-of-type(4)"
+                ],
+                [
+                    "text/Miss"
+                ]
+            ],
+            "offsetY": 11,
+            "offsetX": 51
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r5e\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5e:\"]"
+                ],
+                [
+                    "pierce/#\\:r5e\\:"
+                ]
+            ],
+            "offsetY": 29.449981689453125,
+            "offsetX": 31.29998779296875
+        },
+        {
+            "type": "change",
+            "value": "S",
+            "selectors": [
+                [
+                    "#\\:r5e\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5e:\"]"
+                ],
+                [
+                    "pierce/#\\:r5e\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "s",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Sai",
+            "selectors": [
+                [
+                    "#\\:r5e\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5e:\"]"
+                ],
+                [
+                    "pierce/#\\:r5e\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r5f\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5f:\"]"
+                ],
+                [
+                    "pierce/#\\:r5f\\:"
+                ]
+            ],
+            "offsetY": 10.449981689453125,
+            "offsetX": 60.25
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "Shift"
+        },
+        {
+            "type": "keyUp",
+            "key": "Shift",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "tejaswi",
+            "selectors": [
+                [
+                    "#\\:r5f\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5f:\"]"
+                ],
+                [
+                    "pierce/#\\:r5f\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r5g\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5g:\"]"
+                ],
+                [
+                    "pierce/#\\:r5g\\:"
+                ]
+            ],
+            "offsetY": 29.387496948242188,
+            "offsetX": 243.39999389648438
+        },
+        {
+            "type": "change",
+            "value": "2001-02-06",
+            "selectors": [
+                [
+                    "#\\:r5g\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5g:\"]"
+                ],
+                [
+                    "pierce/#\\:r5g\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 276,
+            "offsetX": 666
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/F"
+                ],
+                [
+                    "#menu-c5dcd066-f427-477c-8f46-7e384fc8d873__3fdaa8aa-fdab-4d51-a2dc-7401d505694b\\:1A__tab1 li:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\":r5i:\"]/li[2]"
+                ],
+                [
+                    "pierce/#menu-c5dcd066-f427-477c-8f46-7e384fc8d873__3fdaa8aa-fdab-4d51-a2dc-7401d505694b\\:1A__tab1 li:nth-of-type(2)"
+                ]
+            ],
+            "offsetY": 19,
+            "offsetX": 50
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 253,
+            "offsetX": 981
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Married"
+                ],
+                [
+                    "#menu-f3ce0545-ca04-4daa-9c3a-3cc519bc9640__3fdaa8aa-fdab-4d51-a2dc-7401d505694b\\:1A__tab1 li:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\":r5k:\"]/li[2]"
+                ],
+                [
+                    "pierce/#menu-f3ce0545-ca04-4daa-9c3a-3cc519bc9640__3fdaa8aa-fdab-4d51-a2dc-7401d505694b\\:1A__tab1 li:nth-of-type(2)"
+                ],
+                [
+                    "text/Married"
+                ]
+            ],
+            "offsetY": 21,
+            "offsetX": 65
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 271,
+            "offsetX": 1171
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Salaried[role=\"option\"]"
+                ],
+                [
+                    "#menu-22b1ac8b-1e88-4ce3-a282-7788c22aeb2c__3fdaa8aa-fdab-4d51-a2dc-7401d505694b\\:1A__tab1 li:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\":r5m:\"]/li[1]"
+                ],
+                [
+                    "pierce/#menu-22b1ac8b-1e88-4ce3-a282-7788c22aeb2c__3fdaa8aa-fdab-4d51-a2dc-7401d505694b\\:1A__tab1 li:nth-of-type(1)"
+                ]
+            ],
+            "offsetY": 21,
+            "offsetX": 17
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r5n\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5n:\"]"
+                ],
+                [
+                    "pierce/#\\:r5n\\:"
+                ]
+            ],
+            "offsetY": 19.649993896484375,
+            "offsetX": 168.39999389648438
+        },
+        {
+            "type": "change",
+            "value": "130",
+            "selectors": [
+                [
+                    "#\\:r5n\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5n:\"]"
+                ],
+                [
+                    "pierce/#\\:r5n\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r5o\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5o:\"]"
+                ],
+                [
+                    "pierce/#\\:r5o\\:"
+                ]
+            ],
+            "offsetY": 21.649993896484375,
+            "offsetX": 66.3499755859375
+        },
+        {
+            "type": "change",
+            "value": "140",
+            "selectors": [
+                [
+                    "#\\:r5o\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r5o:\"]"
+                ],
+                [
+                    "pierce/#\\:r5o\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(14) label:nth-of-type(2) input"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[2]/div/div[3]/div/form/div[4]/div[2]/div/div[3]/div/div[2]/div/div/div[14]/div/div/div/div/div[2]/label[2]/span[1]/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(14) label:nth-of-type(2) input"
+                ]
+            ],
+            "offsetY": 15.1875,
+            "offsetX": 14
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 198,
+            "offsetX": 439
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Miss[role=\"option\"]"
+                ],
+                [
+                    "li:nth-of-type(4)"
+                ],
+                [
+                    "xpath///*[@id=\":r4k:\"]/li[4]"
+                ],
+                [
+                    "pierce/li:nth-of-type(4)"
+                ]
+            ],
+            "offsetY": 17,
+            "offsetX": 54
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r4l\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r4l:\"]"
+                ],
+                [
+                    "pierce/#\\:r4l\\:"
+                ]
+            ],
+            "offsetY": 27.449996948242188,
+            "offsetX": 62.75
+        },
+        {
+            "type": "change",
+            "value": "S",
+            "selectors": [
+                [
+                    "#\\:r4l\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r4l:\"]"
+                ],
+                [
+                    "pierce/#\\:r4l\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "s",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Siri",
+            "selectors": [
+                [
+                    "#\\:r4l\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r4l:\"]"
+                ],
+                [
+                    "pierce/#\\:r4l\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 210,
+            "offsetX": 939
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Spouse"
+                ],
+                [
+                    "#menu-8630fabc-edfa-44e6-a1d7-cfcbfc9f755f li:nth-of-type(3)"
+                ],
+                [
+                    "xpath///*[@id=\":r4n:\"]/li[3]"
+                ],
+                [
+                    "pierce/#menu-8630fabc-edfa-44e6-a1d7-cfcbfc9f755f li:nth-of-type(3)"
+                ],
+                [
+                    "text/Spouse"
+                ]
+            ],
+            "offsetY": 21,
+            "offsetX": 41
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r4o\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r4o:\"]"
+                ],
+                [
+                    "pierce/#\\:r4o\\:"
+                ]
+            ],
+            "offsetY": 28.387496948242188,
+            "offsetX": 259.8499755859375
+        },
+        {
+            "type": "change",
+            "value": "1991-03-12",
+            "selectors": [
+                [
+                    "#\\:r4o\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r4o:\"]"
+                ],
+                [
+                    "pierce/#\\:r4o\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 302,
+            "offsetX": 486
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Miss[role=\"option\"]"
+                ],
+                [
+                    "li:nth-of-type(4)"
+                ],
+                [
+                    "xpath///*[@id=\":r4q:\"]/li[4]"
+                ],
+                [
+                    "pierce/li:nth-of-type(4)"
+                ]
+            ],
+            "offsetY": 19,
+            "offsetX": 52
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:r4r\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r4r:\"]"
+                ],
+                [
+                    "pierce/#\\:r4r\\:"
+                ]
+            ],
+            "offsetY": 14.649993896484375,
+            "offsetX": 39.9375
+        },
+        {
+            "type": "change",
+            "value": "S",
+            "selectors": [
+                [
+                    "#\\:r4r\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r4r:\"]"
+                ],
+                [
+                    "pierce/#\\:r4r\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "s",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Sai",
+            "selectors": [
+                [
+                    "#\\:r4r\\:"
+                ],
+                [
+                    "xpath///*[@id=\":r4r:\"]"
+                ],
+                [
+                    "pierce/#\\:r4r\\:"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 279,
+            "offsetX": 1184
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Spouse[role=\"option\"]"
+                ],
+                [
+                    "#menu-d8f61797-4dc2-4771-a666-dde851b977e9 li:nth-of-type(3)"
+                ],
+                [
+                    "xpath///*[@id=\":r4t:\"]/li[3]"
+                ],
+                [
+                    "pierce/#menu-d8f61797-4dc2-4771-a666-dde851b977e9 li:nth-of-type(3)"
+                ]
+            ],
+            "offsetY": 11,
+            "offsetX": 45
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 165,
+            "offsetX": 482
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Salaried[role=\"option\"]"
+                ],
+                [
+                    "#menu-cec7c235-d6f0-443f-ab27-cd0f7de4daf1 li:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\":r4v:\"]/li[1]"
+                ],
+                [
+                    "pierce/#menu-cec7c235-d6f0-443f-ab27-cd0f7de4daf1 li:nth-of-type(1)"
+                ]
+            ],
+            "offsetY": 7,
+            "offsetX": 121
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(5) div:nth-of-type(6) label:nth-of-type(2) input"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[2]/div/div[3]/div/form/div[5]/div[2]/div/div[6]/div/div/div/div/div[2]/label[2]/span[1]/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(5) div:nth-of-type(6) label:nth-of-type(2) input"
+                ]
+            ],
+            "offsetY": 13.787490844726562,
+            "offsetX": 10.9124755859375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Customer confirms that he has an active HDFC ERGO policy and the premium of the policy is above 2000."
+                ],
+                [
+                    "div:nth-of-type(5) div:nth-of-type(12) input"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[2]/div/div[3]/div/form/div[5]/div[2]/div/div[12]/div/div/div/div/label/span[1]/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(5) div:nth-of-type(12) input"
+                ]
+            ],
+            "offsetY": 13.6875,
+            "offsetX": 5.199981689453125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.preview-section-content > div > div:nth-of-type(1) label:nth-of-type(2) input"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[2]/div/div[3]/div/form/div[6]/div[2]/div/div[1]/div/div/div/div/div[2]/label[2]/span[1]/input"
+                ],
+                [
+                    "pierce/div.preview-section-content > div > div:nth-of-type(1) label:nth-of-type(2) input"
+                ]
+            ],
+            "offsetY": 8.087493896484375,
+            "offsetX": 10.9124755859375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(6) > div.preview-section-content > div > div:nth-of-type(3) label:nth-of-type(1) input"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[2]/div/div[3]/div/form/div[6]/div[2]/div/div[3]/div/div/div/div/div[2]/label[1]/span[1]/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(6) > div.preview-section-content > div > div:nth-of-type(3) label:nth-of-type(1) input"
+                ]
+            ],
+            "offsetY": 11.387496948242188,
+            "offsetX": 12.86248779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 133,
+            "offsetX": 930
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/50000"
+                ],
+                [
+                    "li:nth-of-type(5)"
+                ],
+                [
+                    "xpath///*[@id=\":r65:\"]/li[5]"
+                ],
+                [
+                    "pierce/li:nth-of-type(5)"
+                ],
+                [
+                    "text/50000"
+                ]
+            ],
+            "offsetY": 13,
+            "offsetX": 52
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(6) div:nth-of-type(4) label:nth-of-type(2) input"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[2]/div/div[3]/div/form/div[6]/div[2]/div/div[4]/div/div/div/div/div[2]/label[2]/span[1]/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(6) div:nth-of-type(4) label:nth-of-type(2) input"
+                ]
+            ],
+            "offsetY": 19.587493896484375,
+            "offsetX": 13.9124755859375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(6) div:nth-of-type(5) label:nth-of-type(1) input"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[2]/div/div[3]/div/form/div[6]/div[2]/div/div[5]/div/div/div/div/div[2]/label[1]/span[1]/input"
+                ],
+                [
+                    "pierce/div:nth-of-type(6) div:nth-of-type(5) label:nth-of-type(1) input"
+                ]
+            ],
+            "offsetY": 23.387496948242188,
+            "offsetX": 4.86248779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "body"
+                ],
+                [
+                    "xpath//html/body"
+                ],
+                [
+                    "pierce/body"
+                ]
+            ],
+            "offsetY": 295,
+            "offsetX": 982
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/1500"
+                ],
+                [
+                    "#menu-12b9eea6-1d74-43ff-8a6a-2e64600ad33c li:nth-of-type(3)"
+                ],
+                [
+                    "xpath///*[@id=\":r67:\"]/li[3]"
+                ],
+                [
+                    "pierce/#menu-12b9eea6-1d74-43ff-8a6a-2e64600ad33c li:nth-of-type(3)"
+                ],
+                [
+                    "text/1500"
+                ]
+            ],
+            "offsetY": 20,
+            "offsetX": 90
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Calculate Premium"
+                ],
+                [
+                    "button:nth-of-type(3)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div[2]/div[2]/div/div[3]/div/form/div[8]/button[3]"
+                ],
+                [
+                    "pierce/button:nth-of-type(3)"
+                ],
+                [
+                    "text/Calculate Premium"
+                ]
+            ],
+            "offsetY": 13.1875,
+            "offsetX": 44.4000244140625
+        }
+    ]
+}

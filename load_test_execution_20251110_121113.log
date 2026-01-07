@@ -1,0 +1,8 @@
+2025-11-10 12:11:13,138 - __main__ - INFO - === Starting Performance Test: 100 Users ===
+2025-11-10 12:11:13,140 - __main__ - INFO - Test Configuration:
+2025-11-10 12:11:13,141 - __main__ - INFO -   • Total Users: 100
+2025-11-10 12:11:13,141 - __main__ - INFO -   • Ramp-up Time: 120 seconds
+2025-11-10 12:11:13,142 - __main__ - INFO -   • Max Concurrent Workers: 50
+2025-11-10 12:11:13,142 - __main__ - INFO -   • Workflow: LoginLogout
+2025-11-10 12:11:13,143 - __main__ - INFO -   • Log File: load_test_execution_20251110_121113.log
+2025-11-10 12:11:13,144 - __main__ - ERROR - Performance test execution failed: 'charmap' codec can't encode characters in position 0-1: character maps to <undefined>

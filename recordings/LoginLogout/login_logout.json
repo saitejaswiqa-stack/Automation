@@ -1,0 +1,89 @@
+[
+  {
+    "type": "goto",
+    "url": "CONFIG_URL"
+  },
+  {
+    "type": "wait",
+    "seconds": 3
+  },
+  {
+    "type": "input",
+    "xpath": "//input[@name='username' or contains(@id, 'r')]",
+    "value": "CONFIG_USERNAME"
+  },
+  {
+    "type": "wait",
+    "seconds": 2
+  },
+  {
+    "type": "recaptcha"
+  },
+  {
+    "type": "wait",
+    "seconds": 2
+  },
+  {
+    "type": "click",
+    "xpath": "//button[contains(text(), 'Proceed') or @type='submit']"
+  },
+  {
+    "type": "wait",
+    "seconds": 2
+  },
+  {
+    "type": "input",
+    "xpath": "//input[@type='password' or contains(@id, 'r')]",
+    "value": "CONFIG_PASSWORD"
+  },
+  {
+    "type": "wait",
+    "seconds": 2
+  },
+  {
+    "type": "click",
+    "xpath": "//button[contains(text(), 'Proceed') or @type='submit']"
+  },
+  {
+    "type": "wait",
+    "seconds": 3
+  },
+  {
+    "type": "screenshot",
+    "filename": "login_success.png"
+  },
+  {
+    "type": "wait",
+    "seconds": 3
+  },
+  {
+    "type": "click",
+    "xpath": "//*[@id=\"root\"]/div/div[1]/div[1]/div/div[2]/div/div/button/div",
+    "critical": true
+  },
+  {
+    "type": "wait",
+    "seconds": 3
+  },
+  {
+    "type": "screenshot",
+    "filename": "account_menu_opened.png"
+  },
+  {
+    "type": "wait",
+    "seconds": 2
+  },
+  {
+    "type": "jsclick",
+    "xpath": "/html/body/div[5]/div[3]/ul/div[3]/button[2]",
+    "critical": true
+  },
+  {
+    "type": "wait",
+    "seconds": 3
+  },
+  {
+    "type": "screenshot",
+    "filename": "logout_success.png"
+  }
+]

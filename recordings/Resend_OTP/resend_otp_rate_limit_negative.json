@@ -1,0 +1,86 @@
+[
+  {
+    "type": "goto",
+    "url": "CONFIG_URL"
+  },
+  {
+    "type": "wait",
+    "seconds": 2
+  },
+  {
+    "type": "input",
+    "xpath": "//input[@name='username' or contains(@id, 'r')]",
+    "value": "CONFIG_USERNAME"
+  },
+  {
+    "type": "wait",
+    "seconds": 1
+  },
+  {
+    "type": "recaptcha"
+  },
+  {
+    "type": "wait",
+    "seconds": 1
+  },
+  {
+    "type": "click",
+    "xpath": "//button[contains(text(), 'Proceed') or @type='submit']"
+  },
+  {
+    "type": "wait",
+    "seconds": 2
+  },
+  {
+    "type": "click",
+    "xpath": "//*[@id=\"root\"]/div/div[1]/div[2]/div/form/p"
+  },
+  {
+    "type": "wait",
+    "seconds": 2
+  },
+  {
+    "type": "click",
+    "xpath": "/html/body/div[3]/div[3]/div/div/div[2]/button[2]"
+  },
+  {
+    "type": "wait",
+    "seconds": 2
+  },
+  {
+    "type": "click",
+    "xpath": "//html/body/div[3]/div[3]/div/div/div[1]/div[2]/a"
+  },
+  {
+    "type": "wait",
+    "seconds": 1
+  },
+  {
+    "type": "click",
+    "xpath": "//html/body/div[4]/div/div[6]/button[1]"
+  },
+  {
+    "type": "wait",
+    "seconds": 1
+  },
+  {
+    "type": "click",
+    "xpath": "//html/body/div[3]/div[3]/div/div/div[1]/div[2]/a"
+  },
+  {
+    "type": "wait",
+    "seconds": 2
+  },
+  {
+    "type": "validate",
+    "xpath": "//*[contains(@class, 'error') or contains(@class, 'alert') or contains(@class, 'warning') or contains(@class, 'danger') or contains(@class, 'info') or contains(@class, 'message')]",
+    "expected_text": "",
+    "validation_type": "exists"
+  },
+  {
+    "type": "screenshot",
+    "filename": "resend_otp_rate_limit_error.png"
+  }
+]
+
+

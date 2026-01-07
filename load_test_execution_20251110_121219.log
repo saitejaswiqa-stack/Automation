@@ -1,0 +1,8 @@
+2025-11-10 12:12:19,277 - __main__ - INFO - === Starting Performance Test: 100 Users ===
+2025-11-10 12:12:19,278 - __main__ - INFO - Test Configuration:
+2025-11-10 12:12:19,279 - __main__ - INFO -   • Total Users: 100
+2025-11-10 12:12:19,279 - __main__ - INFO -   • Ramp-up Time: 120 seconds
+2025-11-10 12:12:19,279 - __main__ - INFO -   • Max Concurrent Workers: 50
+2025-11-10 12:12:19,280 - __main__ - INFO -   • Workflow: LoginLogout
+2025-11-10 12:12:19,280 - __main__ - INFO -   • Log File: load_test_execution_20251110_121219.log
+2025-11-10 12:12:19,281 - __main__ - ERROR - Performance test execution failed: EOF when reading a line
